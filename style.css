@@ -22,6 +22,9 @@ nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-color:
 .hero>div{align-self:center;padding:clamp(32px,5vw,72px) clamp(20px,4vw,56px) clamp(32px,5vw,72px) max(5vw,16px,calc((100vw - 1240px)/2))}
 .hero>img{width:100%;height:100%;min-height:420px;max-height:640px;object-fit:cover}
 .hero a:not(.btn){color:#fff}.hero p{font-size:19px}
+.feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--lake)}
+.feature>img{width:100%;height:100%;max-height:600px;object-fit:cover}
+.feature>div{align-self:center;padding:clamp(28px,5vw,64px) max(5vw,16px,calc((100vw - 1240px)/2)) clamp(28px,5vw,64px) clamp(20px,4vw,56px)}
 .trips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px;margin-top:28px}
 .trips a{color:var(--ink);text-decoration:none}
 .trips img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;margin-bottom:14px}
@@ -43,5 +46,5 @@ dialog{border:0;padding:0;background:none;max-width:96vw;max-height:96vh}dialog:
 dialog img{max-width:96vw;max-height:84vh;margin:auto}dialog button{display:flex;margin:12px auto 0;border:0;font:inherit;font-weight:750;cursor:pointer}
 .people{font-size:20px}.people a{font-weight:750;overflow-wrap:anywhere}
 footer{background:var(--deep);color:#fff}footer a{color:#fff}footer p{margin:0 0 6px}
-@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr)}.hero>img{order:-1;height:52vw;min-height:240px}.hero>div{padding:28px max(5vw,16px) 36px}.trips{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.two,.three{grid-template-columns:minmax(0,1fr)}header .home img{width:120px}nav{gap:0 18px}nav a{font-size:15px}}
+@media(max-width:800px){.hero,.feature{grid-template-columns:minmax(0,1fr)}.feature>img{height:60vw}.feature>div{padding:28px max(5vw,16px) 36px}.hero>img{order:-1;height:52vw;min-height:240px}.hero>div{padding:28px max(5vw,16px) 36px}.trips{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.two,.three{grid-template-columns:minmax(0,1fr)}header .home img{width:120px}nav{gap:0 18px}nav a{font-size:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
